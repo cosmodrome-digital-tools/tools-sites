@@ -63,7 +63,24 @@ for (const site of sites) {
   // Required source files
   const adsTxt = join(s, 'public', 'ads.txt');
   if (!existsSync(adsTxt)) fail(`${site}: missing public/ads.txt`);
-  else if (/pub-X{16}/.test(read(adsTxt)) || !/^google\.com,\s*pub-\d{16}/m.test(read(adsTxt))) warn(`${site}: ads.txt has no real publisher ID yet`);
+  else {
+    // ads.txt convention: one comment line while ads are off; the go-live change is one added line
+    // `google.com, pub-<16 digits>, DIRECT, f08c47fec0942fa0` (see the site README / HANDOFF-legal.md).
+    const txt = read(adsTxt);
+    if (/pub-X|TODO/i.test(txt)) fail(`${site}: ads.txt still has a placeholder (pub-X… or TODO)`);
+    const realLine = /^google\.com,\s*pub-\d{16},\s*DIRECT,\s*f08c47fec0942fa0\s*$/m.test(txt);
+    if (cfg.ads?.enabled && !realLine) fail(`${site}: ads.enabled is true but ads.txt has no google.com, pub-…, DIRECT line`);
+    if (cfg.ads?.enabled && realLine && !txt.includes(cfg.publisherId)) fail(`${site}: ads.txt publisher ID does not match site.config publisherId`);
+    if (!realLine) warn(`${site}: ads.txt has no publisher line yet (expected while ads are off)`);
+  }
+  // Legal pages: one effective date and one last-updated date, identical at top and bottom of every page.
+  const legalDates = new Set();
+  for (const page of ['privacy', 'terms', 'disclaimer']) {
+    const p = join(s, 'src', 'content', 'pages', `${page}.md`);
+    if (!existsSync(p)) continue;
+    for (const m of read(p).matchAll(/^\*\*(Effective Date|Last Updated):\*\* (.+)$/gm)) legalDates.add(`${m[1]}=${m[2].trim()}`);
+  }
+  if (legalDates.size > 2) fail(`${site}: legal pages disagree on dates (${[...legalDates].join('; ')})`);
   for (const page of ['privacy', 'terms', 'disclaimer', 'about', 'contact']) {
     if (!existsSync(join(s, 'src', 'content', 'pages', `${page}.md`))) fail(`${site}: missing src/content/pages/${page}.md`);
   }
@@ -104,6 +121,13 @@ for (const site of sites) {
   const dist = join(s, 'dist');
   if (!existsSync(dist)) { fail(`${site}: no dist/ (run npm run build first)`); continue; }
   for (const f of ['sitemap-index.xml', '404.html', 'robots.txt', 'ads.txt']) if (!existsSync(join(dist, f))) fail(`${site}: dist/ lacks ${f}`);
+  // Security headers (HYC-10): global block in public/_headers, copied to dist/_headers.
+  const headersFile = join(dist, '_headers');
+  const hdrs = existsSync(headersFile) ? read(headersFile) : '';
+  for (const h of ['X-Content-Type-Options: nosniff', 'Referrer-Policy: strict-origin-when-cross-origin', 'Strict-Transport-Security: max-age=31536000']) {
+    if (!hdrs.includes(h)) fail(`${site}: dist/_headers lacks "${h}"`);
+  }
+  if (!/Permissions-Policy:[^\n]*geolocation=\(\)/.test(hdrs)) fail(`${site}: dist/_headers lacks Permissions-Policy geolocation=()`);
   if (existsSync(join(dist, 'robots.txt'))) {
     const robots = read(join(dist, 'robots.txt'));
     if (!/User-agent: Mediapartners-Google\s*\nAllow: \//.test(robots)) fail(`${site}: robots.txt must allow Mediapartners-Google`);

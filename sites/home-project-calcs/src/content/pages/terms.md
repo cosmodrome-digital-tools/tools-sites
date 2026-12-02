@@ -4,15 +4,15 @@ description: The rules that apply when you use the Home & Yard Calcs website and
 draft: false
 ---
 
-**Effective Date:** October 21, 2026
+**Effective Date:** December 2, 2026
 
-**Last Updated:** October 21, 2026
+**Last Updated:** December 2, 2026
 
 PLEASE READ THESE TERMS OF USE CAREFULLY. BY ACCESSING OR USING THE SITE, YOU AGREE TO BE BOUND BY THESE TERMS. IF YOU DO NOT AGREE, YOU MUST NOT ACCESS OR USE THE SITE. ARTICLE 16 CONTAINS A BINDING INDIVIDUAL ARBITRATION PROVISION AND A WAIVER OF CLASS ACTIONS THAT AFFECT YOUR LEGAL RIGHTS, INCLUDING A RIGHT TO OPT OUT WITHIN THIRTY (30) DAYS. PLEASE READ ARTICLE 16 CAREFULLY.
 
 ## ARTICLE 1. DEFINITIONS AND PARTIES
 
-**1.1 Operator.** The website known as Home & Yard Calcs and located at homeandyardcalcs.com is owned and operated by Home & Yard Calcs (the "Operator," "we," "us," or "our").
+**1.1 Operator.** The website known as Home & Yard Calcs and located at homeandyardcalcs.com is owned and operated by Cosmodrome Digital (the "Operator," "we," "us," or "our").
 
 **1.2 Definitions.** As used in these Terms of Use: (a) "Site" means the website located at homeandyardcalcs.com, including all of its pages, subdomains, calculators, tools, and features; (b) "Tools" means the materials calculators, estimators, span and spacing references, converters, and other interactive utilities made available on the Site; (c) "Content" means all text, data, tables, graphics, images, layouts, explanations, formulas, assumptions, methodologies, and other materials made available on the Site, including the Tools and their output; (d) "Terms" means these Terms of Use, together with all documents incorporated herein by reference; and (e) "you" and "your" mean any person who accesses or uses the Site.
 
@@ -146,6 +146,6 @@ To the fullest extent permitted by applicable law, you agree to defend, indemnif
 
 Questions concerning these Terms may be directed to the Operator by electronic mail at cosmodromedigital@gmail.com.
 
-**Effective Date:** October 21, 2026
+**Effective Date:** December 2, 2026
 
-**Last Updated:** October 21, 2026
+**Last Updated:** December 2, 2026

@@ -4,13 +4,13 @@ description: Why Home & Yard Calcs results are planning estimates only and not p
 draft: false
 ---
 
-**Effective Date:** October 21, 2026
+**Effective Date:** December 2, 2026
 
-**Last Updated:** October 21, 2026
+**Last Updated:** December 2, 2026
 
 ## ARTICLE 1. INTRODUCTION
 
-**1.1 Operator.** The website known as Home & Yard Calcs and located at homeandyardcalcs.com (the "Site") is owned and operated by Home & Yard Calcs (the "Operator," "we," "us," or "our").
+**1.1 Operator.** The website known as Home & Yard Calcs and located at homeandyardcalcs.com (the "Site") is owned and operated by Cosmodrome Digital (the "Operator," "we," "us," or "our").
 
 **1.2 Incorporation.** This Disclaimer applies to all calculators, estimators, span and spacing references, converters, and other tools (collectively, "Tools") and to all articles, explanations, tables, data, and other materials (together with the Tools, the "Content") made available on the Site. This Disclaimer is incorporated into and forms part of the Home & Yard Calcs Terms of Use, available at [/terms/](/terms/) (the "Terms"). Capitalized terms used but not defined in this Disclaimer have the meanings given to them in the Terms.
 
@@ -94,6 +94,6 @@ The Operator may amend this Disclaimer at any time by posting the amended Discla
 
 Questions concerning this Disclaimer, or reports of a possible error in any Tool or Content, may be directed to the Operator by electronic mail at cosmodromedigital@gmail.com.
 
-**Effective Date:** October 21, 2026
+**Effective Date:** December 2, 2026
 
-**Last Updated:** October 21, 2026
+**Last Updated:** December 2, 2026
