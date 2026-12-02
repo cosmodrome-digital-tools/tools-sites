@@ -4,13 +4,13 @@ description: How Home & Yard Calcs handles information when you use its free cal
 draft: false
 ---
 
-**Effective Date:** October 21, 2026
+**Effective Date:** December 2, 2026
 
-**Last Updated:** November 10, 2026
+**Last Updated:** December 2, 2026
 
 ## ARTICLE 1. INTRODUCTION AND IDENTITY OF THE OPERATOR
 
-**1.1 Operator.** The website known as Home & Yard Calcs and located at homeandyardcalcs.com, together with all of its pages, calculators, tools, and content (collectively, the "Site"), is owned and operated by Home & Yard Calcs (the "Operator," "we," "us," or "our").
+**1.1 Operator.** The website known as Home & Yard Calcs and located at homeandyardcalcs.com, together with all of its pages, calculators, tools, and content (collectively, the "Site"), is owned and operated by Cosmodrome Digital (the "Operator," "we," "us," or "our").
 
 **1.2 Purpose.** This Privacy Policy (this "Policy") describes the types of information that may be collected from or about you ("you" or "your") when you access or use the Site, how such information is used and disclosed, and the choices and rights available to you with respect to such information.
 
@@ -70,7 +70,7 @@ draft: false
 
 **7.3 Changing Your Choices.** When the CMP is enabled, you may review, change, or withdraw your consent at any time by selecting the "Privacy and cookie settings" link in the footer of the Site, which will reopen the consent message. Withdrawal of consent does not affect the lawfulness of processing carried out before withdrawal. You may also delete or block cookies through your browser settings, although doing so may affect how the Site functions.
 
-**7.4 United States.** When advertising is enabled, if you access the Site from a U.S. state that has enacted a comprehensive consumer privacy law, the CMP may present a US state regulations message or a "Do not sell or share my personal information" link that allows you to opt out of the sale of your personal information or the sharing or processing of your personal information for targeted (cross-context behavioral) advertising, as further described in Article 9.
+**7.4 United States.** When advertising is enabled, if you access the Site from a U.S. state that has enacted a comprehensive consumer privacy law, the CMP may present a US state regulations message or a "Do not sell or share my personal information" link that allows you to opt out of the sale of your personal information or the sharing or processing of your personal information for targeted (cross-context behavioral) advertising, as further described in Article 9. When advertising is enabled, the Site will also be configured to recognize the Global Privacy Control ("GPC") signal: if your browser transmits a GPC signal, we will treat it as a valid request to opt out of the sale and sharing of your personal information and of targeted advertising for that browser, to the extent required by applicable law. Until personalized advertising is enabled, the Site does not sell or share personal information, so a GPC signal requires no further action.
 
 ## ARTICLE 8. ADDITIONAL INFORMATION FOR VISITORS IN THE EEA, UNITED KINGDOM, AND SWITZERLAND
 
@@ -118,7 +118,7 @@ draft: false
 
 ## ARTICLE 11. DO NOT TRACK
 
-Some web browsers transmit "Do Not Track" signals. Because there is no uniform industry standard for interpreting such signals, the Site does not currently respond to Do Not Track signals.
+Some web browsers transmit "Do Not Track" signals. Because there is no uniform industry standard for interpreting such signals, the Site does not currently respond to Do Not Track signals. This Article does not limit the Global Privacy Control commitment in Section 7.4.
 
 ## ARTICLE 12. CHILDREN'S PRIVACY
 
@@ -148,6 +148,6 @@ The Operator may amend this Policy from time to time. When we do, we will post t
 
 If you have any questions about this Policy or wish to exercise any of your rights, please contact the Operator by electronic mail at cosmodromedigital@gmail.com.
 
-**Effective Date:** October 21, 2026
+**Effective Date:** December 2, 2026
 
-**Last Updated:** October 21, 2026
+**Last Updated:** December 2, 2026

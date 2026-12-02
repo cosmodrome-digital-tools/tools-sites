@@ -4,3 +4,10 @@ https://tools-home-project-calcs.cosmodromedigital.workers.dev/*
 
 https://:preview-tools-home-project-calcs.cosmodromedigital.workers.dev/*
   X-Robots-Tag: noindex, nofollow
+
+# Security headers for every response (HYC-10). No blocking CSP yet; a draft is in sites/home-project-calcs/HANDOFF-legal.md.
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: geolocation=(), camera=(), microphone=()
+  Strict-Transport-Security: max-age=31536000
